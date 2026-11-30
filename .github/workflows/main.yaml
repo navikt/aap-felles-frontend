@@ -68,7 +68,6 @@ jobs:
           ---
           '@navikt/aap-felles-css': ${release_type}
           '@navikt/aap-felles-prettier': ${release_type}
-          '@navikt/aap-felles-utils': ${release_type}
           '@navikt/eslint-config-aap': ${release_type}
           ---
 
