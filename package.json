@@ -23,7 +23,7 @@
   },
   "prettier": "@navikt/aap-felles-prettier",
   "devDependencies": {
-    "@navikt/aap-felles-prettier": "^6.3.0"
+    "@navikt/aap-felles-prettier": "workspace:*"
   },
   "dependencies": {
     "@changesets/cli": "^2.31.1"

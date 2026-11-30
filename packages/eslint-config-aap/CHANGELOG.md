@@ -1,5 +1,11 @@
 # Change Log
 
+## 7.0.0
+
+### Major Changes
+
+- Automated major release triggered by commit b625270bc8bf12ceef0bba4b8b301deb875d7b51.
+
 ## 6.14.0
 
 ### Minor Changes
