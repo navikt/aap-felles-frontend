@@ -39,8 +39,8 @@ Github Actions publiserer pakkene etter at versjonsendringene er pushet til `mai
 Pass på at dependencies legges i riktig packages/aap-felles-\*\*\*\*/package.json. Eksempler:
 
 ```
-yarn workspace @navikt/aap-felles-utils add PACKAGENAME
-yarn workspace @navikt/aap-felles-utils add PACKAGENAME -dev
+yarn workspace @navikt/aap-felles-css add PACKAGENAME
+yarn workspace @navikt/aap-felles-css add PACKAGENAME -dev
 ```
 
 ## Oppgradering av pakker
@@ -50,16 +50,3 @@ Pakker oppgraderes med yarn. Oppgradering av pakker oppdaterer alle workspaces p
 ```
 yarn upgrade-interactive
 ```
-
-## aap-felles-utils
-
-Felles funksjoner som brukes til å logge inn og autentisere med idporten.
-
-auth-biblopteket krever at følgende env-variabler settes i appen:
-| env-variabel                    | kilde |
-|---------------------------------|-------|
-| WONDERWALL_REDIRECT_DESTINATION | app   |
-| IDPORTEN_WELL_KNOWN_URL         | nais  |
-| TOKEN_X_WELL_KNOWN_URL          | nais  |
-| TOKEN_X_PRIVATE_JWK             | nais  |
-| TOKEN_X_CLIENT_ID               | nais  |
