@@ -36,11 +36,11 @@ Github Actions publiserer pakkene etter at versjonsendringene er pushet til `mai
 
 ## Legg til dependency i riktig workspace
 
-Pass på at dependencies legges i riktig packages/aap-felles-\*\*\*\*/package.json. Eksempler:
+Pass på at avhengigheter legges i `package.json` for riktig pakke. Eksempler:
 
 ```
-yarn workspace @navikt/aap-felles-css add PACKAGENAME
-yarn workspace @navikt/aap-felles-css add PACKAGENAME -dev
+yarn workspace @navikt/aap-felles-prettier add PACKAGENAME
+yarn workspace @navikt/aap-felles-prettier add PACKAGENAME --dev
 ```
 
 ## Oppgradering av pakker
