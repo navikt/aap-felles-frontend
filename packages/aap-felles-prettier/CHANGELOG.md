@@ -1,5 +1,11 @@
 # Change Log
 
+## 7.3.0
+
+### Minor Changes
+
+- Automated minor release triggered by commit 1094f960040a585e2ccee12b7f64c2dcdee317bb.
+
 ## 7.2.0
 
 ### Minor Changes
