@@ -1,5 +1,11 @@
 # Change Log
 
+## 8.1.1
+
+### Patch Changes
+
+- Automated patch release triggered by commit 542547b43ff88b836fbaea552eaae8057f2b5226.
+
 ## 8.1.0
 
 ### Minor Changes
